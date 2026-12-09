@@ -104,41 +104,38 @@
   <hr>
 
   <script>
-    async function getLastUpdatedTime() {
-      const username = 'ck01106';
-      const repo = 'FY6979962';
-      const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+   async function getLastUpdatedTime() {
+  const username = 'ck01106'; // Make sure this matches your exact GitHub username
+  const repo = 'FY6979962';     // Make sure this matches your exact repository name
+  const url = `https://github.com{username}/${repo}/commits`;
+  const display = document.getElementById('last-updated');
 
-      try {
-        const response = await fetch(url, {
-          method: 'GET',
-          headers: {
-            'Accept': 'application/vnd.github.v3+json',
-          }
-        });
+  try {
+    const response = await fetch(url, {
+      method: 'GET',
+      headers: { 'Accept': 'application/vnd.github.v3+json' }
+    });
 
-        if (!response.ok) {
-          throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
-        }
-
-        const commits = await response.json();
-        if (commits && commits.length > 0) {
-          const lastCommitDate = new Date(commits[0].commit.committer.date);
-          document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
-        } else {
-          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
-        }
-      } catch (error) {
-        console.error('Error fetching the last updated time:', error);
-        document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
-      }
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
     }
 
-    async function verifyLastUpdatedTime() {
-      document.getElementById('last-updated').innerText = 'Verifying...';
-      await getLastUpdatedTime();
-      alert("Last modified time has been successfully verified from GitHub API.");
+    const commits = await response.json();
+    if (commits && commits.length > 0) {
+      const formattedDate = new Date(commits[0].commit.committer.date).toLocaleString();
+      localStorage.setItem('cachedLastUpdated', formattedDate);
+      display.innerText = `Last Modified Time: ${formattedDate}`;
+    } else {
+      display.innerText = 'No commits found in the repository.';
     }
+  } catch (error) {
+    console.error('Error fetching update time:', error);
+    // Use previously saved GitHub time if available, otherwise use browser's document.lastModified
+    const cached = localStorage.getItem('cachedLastUpdated');
+    const fallback = cached || new Date(document.lastModified).toLocaleString();
+    display.innerText = `Last Modified Time: ${fallback}`;
+  }
+}
 
     // Function to calculate word count for a specified section
     function displayWordCount(sectionId) {
