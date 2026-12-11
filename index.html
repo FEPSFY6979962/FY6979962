@@ -5,14 +5,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ENG0018 Computer Laboratory 2026/27 - Hydrogen Fuel</title>
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="icon" href="data:,">
 
   <!-- Style for tables and layout -->
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: #FFFFFF;
+      margin: 0;
+      padding: 0 50px;
+    }
+
+    .banner {
+      display: block;
+      width: 100%;
+      max-width: 1200px;
+      height: auto;
+    }
+
     table {
       font-family: arial, sans-serif;
       border-collapse: collapse;
-      width: 30%;
+      width: 100%;
+      max-width: 360px;
     }
 
     td, th {
@@ -29,15 +53,34 @@
       margin-left: 250px;
     }
 
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
     .mySlides {
       display: none;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 0 16px;
+      }
+
+      .ex1 {
+        margin-left: 0;
+      }
+
+      table {
+        max-width: none;
+      }
     }
   </style>
 </head>
 
-<body style="background-color:#FFFFFF; margin-left:50px;">
+<body>
 
-  <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+  <img class="banner" src="WebBanner2026.png" alt="ENG0018 Computer Laboratory 2026/27 banner" width="1200" height="300">
   <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
   <h2>Student URN: 6979962</h2>
   <hr>
@@ -66,13 +109,13 @@
   <hr>
   <h3 id="Abstract">Abstract</h3>
   <div class="ex1" id="Abstract_InText">
-    <pre>In this paper I have discussed the differences between the hydrogen fuel cells and hydrogen engine and the different ways to source the hydrogen fuel and what impact they have on the environment.</pre>
+    <pre>In this paper, I discuss the differences between hydrogen fuel cells and hydrogen combustion engines, the different ways hydrogen fuel can be sourced, and the environmental impacts of those methods.</pre>
   </div>
 
   <hr>
   <h3 id="Introduction">Introduction</h3>
   <div class="ex1" id="Introduction_InText">
-   Hydrogen fuel has been seen in the past few years as a more environmentally friendly way to fuel a car as compared too traditional fossil fuels and even some electric vehicles. As the construction of the batteries requires drilling on a large scale in order to obtain the rare materials needed. 
+   Hydrogen fuel has been seen in recent years as a more environmentally friendly way to fuel a car compared with traditional fossil fuels and even some electric vehicles. This is because the construction of batteries requires large-scale mining to obtain the rare materials they need.
   </div>
 
   <hr>
@@ -80,11 +123,11 @@
   <div class="ex1" id="Analysis_InText">
     H2-ICE (Hydrogen Combustion) Vehicles:
 
-Hydrogen combustion engines work in a similar way to petrol/diesel engines. They ignite compressed hydrogen gas in the engine cylinders, which turns the engine, and delivers power to the wheels. They’re filled up with hydrogen in the same way you’d fill a conventional car with fossil fuels, (sopp+sopp,2026)  although there is currently only nine hydrogen refuelling stations in the UK. (Intelligent energies,2026)under ideal conditions the engine will only emit water vapour but due too high temperatures they can also emit nitrogen oxides which can be equally damaging to the environment much like the carbon emissions of regular fossil fuel engines. (Strategy boffins,2024). The hydrogen combustion engine has a similar efficiency to fossil fuel combustion engines being around 25-30% on the other hand the hydrogen fuel cell has a much higher efficiency working at over 60% under optimal conditions (Strategy boffins,2024). This still falls short of the efficiency of an electric vehicles lithium ion battery being around 80%(sopp+sopp,2026).
+Hydrogen combustion engines work in a similar way to petrol/diesel engines. They ignite compressed hydrogen gas in the engine cylinders, which turns the engine and delivers power to the wheels. They are filled with hydrogen in a similar way to conventional cars using fossil fuels (Sopp + Sopp, 2026), although there are currently only nine hydrogen refuelling stations in the UK (Intelligent Energy, 2026). Under ideal conditions, the engine will only emit water vapour, but high temperatures can also produce nitrogen oxides, which are harmful to the environment (Strategy Boffins, 2024). Hydrogen combustion engines have an efficiency of around 25–30%, while hydrogen fuel cells can achieve over 60% under optimal conditions (Strategy Boffins, 2024). This is lower than the around 80% efficiency of an electric vehicle lithium-ion battery (Sopp + Sopp, 2026).
 
 HFC (Hydrogen Fuel Cell) Vehicles:
 
-On the other hand, Hydrogen fuel cell vehicles are more comparable to electric vehicles than fossil fuel vehicles. They use the hydrogen gas to trigger an electrochemical reaction, which generates a current, charges the battery, and powers electric motors to drive the wheels. Unlike lithium-ion EVs, they still have an exhaust, but the only waste product produced from the reaction is pure H2O.(sopp+sopp,2026) This means that the environmental effect of fuelling and emissions is close to zero only if the hydrogen sourced is sustainably. 
+Hydrogen fuel-cell vehicles are more comparable to electric vehicles than fossil-fuel vehicles. They use hydrogen gas to trigger an electrochemical reaction, which generates a current, charges the battery, and powers electric motors to drive the wheels. Unlike lithium-ion EVs, they still have an exhaust, but the only waste product produced from the reaction is pure H2O (Sopp + Sopp, 2026). This means that the environmental effect of fuelling and emissions is close to zero only if the hydrogen is sourced sustainably.
 
 
 Different sources of hydrogen 
@@ -93,32 +136,26 @@ Grey hydrogen: made from natural gas without capturing emissions
 Blue hydrogen: produced from fossil fuels with carbon capture
 Green hydrogen: generated via electrolysis powered by renewable energy
 
-In order to obtain green hydrogen water must undergo electrolysis which is the method in which an electric current is passed through water in order to split the hydrogen and oxygen apart. If the electricity used to power the current is also generated from renewable sources, this hydrogen will be produced without the emission of carbon dioxide into the atmosphere, thus making it completely “green.”( Insight,2026)
-Grey hydrogen is the most common type of hydrogen used today, Grey refers to hydrogen produced from natural gas through a process known as steam methane reforming. This method is straightforward and cost-effective, making it popular across multiple industries. However, it is incredibly bad for the environment as a great amount of carbon dioxide is produced during steam methane reforming.(Stargate hydrogen,2025)
-The method of steam methane reforming involves methane and steam reacting to form hydrogen and carbon monoxide. In a process known as steam reforming. The carbon monoxide formed from this process is then reacted with the steam again in order to produce more hydrogen and CO2, as a byproduct, this is referred too as a water-gas shift reaction. The hydrogen is then separated from the other gasses in order to use as fuel and various other applications.(Stargate hydrogen,2025)
-Blue hydrogen is produced in the same way as grey hydrogen, steam methane reforming, but with an additional step, carbon capture storage, Carbon capture storage is a technology that captures and compresses the CO2 produced during steam reforming and stores it underground, suitable locations may include deep saline formations, depleted oil and gas reservoirs, or the deep ocean.(l.Sue Baugh,2026) Or uses it for other purposes, such as enhanced oil recovery or chemical production. Blue hydrogen is a low carbon alternative too grey hydrogen as it captures 70-90% of the carbon produced during steam methane reforming. (Whatiscleanenergy ,2026)
+To obtain green hydrogen, water must undergo electrolysis, a process in which an electric current passes through water to split hydrogen and oxygen apart. If the electricity used to power the current is also generated from renewable sources, this hydrogen will be produced without emitting carbon dioxide, making it “green” (Insight, 2026).
+Grey hydrogen is the most common type of hydrogen used today. It refers to hydrogen produced from natural gas through steam methane reforming. This method is straightforward and cost-effective, making it popular across multiple industries. However, it is harmful to the environment because a large amount of carbon dioxide is produced during steam methane reforming (Stargate Hydrogen, 2025).
+The method of steam methane reforming involves methane and steam reacting to form hydrogen and carbon monoxide. The carbon monoxide formed during this process is then reacted with steam again to produce more hydrogen and CO2 as a by-product. This is referred to as a water-gas shift reaction. The hydrogen is then separated from the other gases for use as fuel and in various other applications (Stargate Hydrogen, 2025).
+Blue hydrogen is produced in the same way as grey hydrogen, through steam methane reforming, but with the additional step of carbon capture and storage. Carbon capture and storage is a technology that captures and compresses the CO2 produced during steam reforming and stores it underground. Suitable locations may include deep saline formations and depleted oil and gas reservoirs (L. Sue Baugh, 2026). Captured CO2 may also be used for other purposes, such as enhanced oil recovery or chemical production. Blue hydrogen is a lower-carbon alternative to grey hydrogen because it captures 70–90% of the carbon produced during steam methane reforming (Whatiscleanenergy, 2026).
 Conclusion.
-I think that the hydrogen combustion engine is the way forward as it still sounds and operates like a classic fossil fuel engine so for all of the people who enjoy the thrills of a classic engine still can but with zero emissions. Even though the engine works at a lower efficiency as compared to the fuel cells it is still well within the acceptable limit as it is extremely similar to the efficiency of a fossil fuel engine. The hydrogen fuel cells still rely on batteries in order to power the drive train of the car which materials still need to be sourced from drilling which makes it not much better then the electric vehicles we already have. If you pair the hydrogen combustion engine with green hydrogen it is a carbon zero engine. So in the next coming years a great investment is going to be needed to greatly increase the number of hydrogen refuelling stations and increase the production of green hydrogen in order to replace grey and blue hydrogen sources. 
+I think hydrogen combustion engines could offer a useful transition for people who value the sound and operation of a classic combustion engine. However, they are not inherently zero-emission engines because their lifecycle emissions depend on the hydrogen source and they can produce nitrogen oxides. Although combustion engines operate at lower efficiency than fuel cells, their efficiency is similar to that of fossil-fuel combustion engines. Hydrogen fuel cells also use batteries to power the drivetrain, and the materials for those batteries must be mined. Pairing hydrogen combustion with green hydrogen can significantly reduce carbon emissions, but it does not guarantee a completely carbon-free engine. Greater investment will be needed in hydrogen refuelling infrastructure and green hydrogen production to replace grey and blue hydrogen sources.
   </div>
  
   <hr>
   <h3 id="References">References</h3>
   <div class="ex1" id="References_InText">
-    <pre>Written by sopp+sopp on Nov 15
-Hydrogen Fuel Cell vs Hydrogen Combustion Vehicles: What's the difference? — sopp + sopp
-Written by intelligent energy 2026
-Hydrogen fuel cells vs combustion - what's the difference?
-Strategy Boffins,feb 2024
-Hydrogen fuel cell vs hydrogen combustion engine - Strategy Boffins
-Insight 2026
-Green Hydrogen: what is it, pros and cons | Prysmian
-Stargate hydrogen 17.10.2025
-Grey Hydrogen | Stargate Hydrogen
-Whatiscleanenergy  2026
-Comparing Blue vs Grey Hydrogen: Main Differences Explained
-l.Sue Baugh,Britanica editors,1.12.2026
-Carbon capture and storage (CCS) | Definition, Process, & Facts | Britannica
-</pre>
+    <ul>
+      <li>Intelligent Energy. (2026). <i>Hydrogen fuel cells vs combustion – What's the difference?</i></li>
+      <li>L. Sue Baugh and Britannica editors. (2026). <i>Carbon capture and storage (CCS): Definition, process, and facts</i>. Britannica.</li>
+      <li>Prysmian. (2026). <i>Green hydrogen: What is it? Pros and cons</i>. Insight.</li>
+      <li>Sopp + Sopp. (2026). <i>Hydrogen fuel cell vs hydrogen combustion vehicles: What's the difference?</i></li>
+      <li>Stargate Hydrogen. (2025). <i>Grey hydrogen</i>.</li>
+      <li>Strategy Boffins. (2024). <i>Hydrogen fuel cell vs hydrogen combustion engine</i>.</li>
+      <li>Whatiscleanenergy. (2026). <i>Comparing blue vs grey hydrogen: Main differences explained</i>.</li>
+    </ul>
   </div>
 
   <hr>
